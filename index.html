@@ -1,0 +1,90 @@
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <h1>Ejercicios de logica de programacion JavaScript</h1>
+
+    <button onclick="diceNota()">Dice Nota</button>
+
+    <button onclick="notaMedia()">Dice media</button>
+
+    <script>
+
+        function diceNota(){
+            let nota = prompt("Dime la nota numerica");
+            let notaNum=Number(nota);
+
+            if (notaNum<0 || notaNum>10){
+                alert("Nota erronea");
+                return;
+            }
+
+            if (notaNum<3) {
+                alert("Muy deficiente");
+                return;
+            }
+
+            if (notaNum>=3 && notaNum<5){
+                alert("insuficiente");
+                return;
+            }
+
+            if (notaNum>=5 && notaNum<6){
+                alert("Suficiente");
+                return;
+            }
+
+            if (notaNum>=6 && notaNum<7){
+                alert("Bien");
+                return;
+            }
+
+            if (notaNum>=7 && notaNum<9){
+                alert("Notable");
+                return;
+            }
+
+            if (notaNum>=9 && notaNum<10){
+            alert("Sobresaliente");
+            return;
+            }
+
+            if (notaNum=10){
+                alert("Perfecto")
+            }
+        }
+
+        function notaMedia(){
+            let nota1 = prompt("Dime la primera nota");
+            let nota2 = prompt("Dime la segunda nota");
+            let nota3 = prompt("Dime la ultima  nota");
+            
+            let nota1Num = Number(nota1);
+            let nota2Num = Number(nota2);
+            let nota3Num = Number(nota3);
+
+            let suma=nota1Num + nota2Num + nota3Num
+            let media =suma /3
+
+            if (media>= 5){
+                alert("Media" + media + ".Aprueba")
+            }
+            else {
+                alert("Media" + media + ".No aprueba")
+            }
+        }
+
+    </script>
+
+</body>
+</html>
